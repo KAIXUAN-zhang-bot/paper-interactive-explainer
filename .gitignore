@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 生成产物（由 build_html.py 产出，勿提交）
+*_standalone.html
+
+# OS
+.DS_Store
